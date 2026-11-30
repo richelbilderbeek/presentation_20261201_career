@@ -4,6 +4,17 @@
 - Goal: showing young biology students the endless career possibilities
   out there for them, to inspire and motivate them in their studies
 
+I have never been able to predict where I'd end up.
+
+
+```mermaid
+flowchart TD
+  happy_with_job[Happy with current job?]
+  look_for_job[Look for a job]
+  happy_with_job --> |no| look_for_job
+  happy_with_job --> |yes| happy_with_job
+  look_for_job --> |get new job| happy_with_job
+```
 
 ## Sketch
 
